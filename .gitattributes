@@ -1,0 +1,5 @@
+# Unix shell script: always LF, otherwise it breaks on Linux/Docker
+gradlew text eol=lf
+
+# Windows batch files: always CRLF
+*.bat text eol=crlf
